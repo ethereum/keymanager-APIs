@@ -75,6 +75,10 @@ components:
   schemas:
     Pubkey:
       $ref: './types/public_key.yaml'
+    ValidatorPubkey:
+      $ref: './types/validator_pubkey.yaml'
+    ClusterLock:
+      $ref: './types/cluster_lock.yaml'
     EthAddress:
       $ref: './types/eth_address.yaml'
     Keystore:

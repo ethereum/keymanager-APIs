@@ -1,0 +1,5 @@
+type: string
+description: |
+  JSON serialized cluster lock that every operator of a threshold key signed. Its format and verification are defined
+  by the keystore's scheme. It is required to import a threshold leanXMSS keystore and ignored otherwise.
+example: '{"cluster_definition":{"name":"example"},"distributed_validators":[],"lock_hash":"0x3f1a…","signature_aggregate":"0x…","node_signatures":["0x…"]}'

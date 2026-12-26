@@ -1,0 +1,6 @@
+type: string
+pattern: "^0x[a-fA-F0-9]{80}$"
+description: |
+    A leanXMSS public key: the 20-byte public parameter followed by the 20-byte Merkle root (`P || root`), as in
+    ERC-8519 and EIP-8483. For a threshold share it is the group key. _40-bytes, hex encoded with 0x prefix, case insensitive._
+example: "0x11111111111111111111111111111111111111112222222222222222222222222222222222222222"
