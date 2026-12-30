@@ -75,6 +75,8 @@ components:
   schemas:
     Pubkey:
       $ref: './types/public_key.yaml'
+    ValidatorPubkey:
+      $ref: './types/validator_pubkey.yaml'
     EthAddress:
       $ref: './types/eth_address.yaml'
     Keystore:

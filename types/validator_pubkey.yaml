@@ -1,0 +1,5 @@
+description: |
+    A BLS public key (48 bytes) or a leanXMSS public key (40 bytes). The length tells them apart.
+oneOf:
+  - $ref: './public_key.yaml'
+  - $ref: './xmss_public_key.yaml'
